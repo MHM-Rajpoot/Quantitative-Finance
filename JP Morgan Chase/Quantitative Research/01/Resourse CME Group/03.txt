@@ -1,0 +1,12 @@
+Discover CME Direct and the WTI Quick Options Grid
+
+Learn how to add efficiencies to your trading using the Quick Options Grid on CME Direct. In one screen, you can see all listed options for an underlying futures contract, with options sorted by days to expiration. The contract codes and underlying futures price will be displayed. You can also view puts and calls by strike, with the ability to adjust the displayed options by expiry time, category of options and Greeks input.
+
+
+About CME Direct
+
+Professional traders turn to CME Direct, the leading trading platform for Energy options volume, for 24-hour streaming liquidity in Crude Oil and Natural Gas Monthly and Weekly options.
+
+Execute covered, multi-leg strategies with a consolidated view of all trades, RFQs, crosses and blocks. Plus, see all listed options for a futures contract. Learn more about the robust features that empower professional traders to optimize their strategies efficiently.
+
+link:: https://www.cmegroup.com/solutions/market-access/cme-direct/request-a-demo.html
